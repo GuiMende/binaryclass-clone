@@ -1,0 +1,75 @@
+::ffff:127.0.0.1 - - [14/Apr/2026 10:34:06] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [14/Apr/2026 10:39:41] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [14/Apr/2026 10:39:41] "GET /acesso/planilha/assets/index-CSR5ozCP.css HTTP/1.1" 200 -
+::1 - - [14/Apr/2026 10:39:41] "GET /acesso/planilha/assets/index-DHzVypit.js HTTP/1.1" 200 -
+::1 - - [14/Apr/2026 10:39:41] "GET / HTTP/1.1" 200 -
+::1 - - [14/Apr/2026 10:39:41] code 404, message File not found
+::1 - - [14/Apr/2026 10:39:41] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [14/Apr/2026 10:39:43] "GET /acesso/ HTTP/1.1" 200 -
+::1 - - [14/Apr/2026 10:39:47] "GET / HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:22] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:22] "GET /acesso/planilha/assets/index-CSR5ozCP.css HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:22] "GET /acesso/planilha/assets/index-DHzVypit.js HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:23] "GET / HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:23] code 404, message File not found
+::1 - - [16/Apr/2026 11:58:23] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [16/Apr/2026 11:58:25] "GET /acesso/ HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:26] "GET / HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:28] "GET /acesso/ HTTP/1.1" 200 -
+::1 - - [16/Apr/2026 11:58:29] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 10:29:49] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 10:29:49] "GET /acesso/planilha/assets/index-CSR5ozCP.css HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 10:29:49] "GET /acesso/planilha/assets/index-DHzVypit.js HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 10:29:49] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 10:29:50] code 404, message File not found
+::1 - - [20/Apr/2026 10:29:50] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 14:55:20] "GET /acesso/planilha/assets/index-CSR5ozCP.css HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 14:55:20] "GET /acesso/planilha/assets/index-DHzVypit.js HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 14:55:20] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 14:55:20] code 404, message File not found
+::1 - - [20/Apr/2026 14:55:20] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 15:58:42] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 15:58:42] code 404, message File not found
+::1 - - [20/Apr/2026 15:58:42] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 15:58:45] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 15:58:45] code 404, message File not found
+::1 - - [20/Apr/2026 15:58:45] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 15:58:48] "GET /acesso/ HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 15:58:49] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 15:59:03] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 15:59:03] code 404, message File not found
+::1 - - [20/Apr/2026 15:59:03] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 15:59:05] "GET / HTTP/1.1" 200 -
+::1 - - [20/Apr/2026 15:59:05] code 404, message File not found
+::1 - - [20/Apr/2026 15:59:05] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 15:59:11] code 404, message File not found
+::1 - - [20/Apr/2026 15:59:11] "GET /login HTTP/1.1" 404 -
+::1 - - [20/Apr/2026 15:59:27] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 00:02:21] "GET /acesso/planilha/ HTTP/1.1" 304 -
+::1 - - [22/Apr/2026 00:02:22] "GET /acesso/planilha/assets/index-CSR5ozCP.css HTTP/1.1" 304 -
+::1 - - [22/Apr/2026 00:02:22] "GET /acesso/planilha/assets/index-DHzVypit.js HTTP/1.1" 304 -
+::1 - - [22/Apr/2026 00:02:22] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 00:02:22] code 404, message File not found
+::1 - - [22/Apr/2026 00:02:22] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [22/Apr/2026 00:52:20] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:10:24] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:10:24] code 404, message File not found
+::1 - - [22/Apr/2026 14:10:24] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [22/Apr/2026 14:11:12] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:11:47] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:11:58] "GET /acesso/ HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:11:59] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:12:32] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:13:56] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:13:56] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:38:41] "GET /acesso/planilha HTTP/1.1" 301 -
+::1 - - [22/Apr/2026 14:38:41] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:47:11] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:53:06] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:53:06] "GET /acesso/planilha/assets/index-B8w1cvqe.js HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:54:39] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:55:57] "GET / HTTP/1.1" 200 -
+::1 - - [22/Apr/2026 14:56:06] "GET / HTTP/1.1" 200 -
+::1 - - [23/Apr/2026 11:54:47] "GET /acesso/planilha/ HTTP/1.1" 200 -
+::1 - - [23/Apr/2026 11:54:48] "GET /acesso/planilha/assets/index-CSR5ozCP.css HTTP/1.1" 200 -
+::1 - - [23/Apr/2026 11:54:48] "GET /acesso/planilha/assets/index-B8w1cvqe.js HTTP/1.1" 200 -

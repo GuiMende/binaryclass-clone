@@ -1,0 +1,7 @@
+{
+  "name": "blue-academy-workspace",
+  "private": true,
+  "scripts": {
+    "up": "powershell -ExecutionPolicy Bypass -File ./start-all.ps1"
+  }
+}

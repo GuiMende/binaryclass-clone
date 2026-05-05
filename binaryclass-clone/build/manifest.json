@@ -1,0 +1,19 @@
+{
+  "short_name": "Blue Academy",
+  "name": "Blue Academy Plataforma",
+  "description": "Plataforma Blue Academy com acesso rapido a conteudos, cursos e ferramentas.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050911",
+  "theme_color": "#437ff4",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
